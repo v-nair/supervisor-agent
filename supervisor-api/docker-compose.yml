@@ -1,0 +1,8 @@
+services:
+  supervisor-api:
+    build: .
+    ports:
+      - "8009:8009"
+    env_file:
+      - .env
+    restart: unless-stopped
